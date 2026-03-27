@@ -206,3 +206,51 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 ArtGenerationVAE/artbench-10-batches-py/
+2 - L Systems and IFs/2 - L Systems and IFs- students - Professors/.idea/2 - L Systems and IFs- students - Professors.iml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Professors/.idea/misc.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Professors/.idea/modules.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Professors/.idea/vcs.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Professors/.idea/workspace.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Professors/.idea/inspectionProfiles/profiles_settings.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Students/.idea/2 - L Systems and IFs- students - Students.iml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Students/.idea/modules.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Students/.idea/vcs.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Students/.idea/workspace.xml
+2 - L Systems and IFs/2 - L Systems and IFs- students - Students/.idea/inspectionProfiles/profiles_settings.xml
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/FashionMNIST/raw/train-images-idx3-ubyte
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/FashionMNIST/raw/train-images-idx3-ubyte.gz
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/FashionMNIST/raw/train-labels-idx1-ubyte
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/FashionMNIST/raw/train-labels-idx1-ubyte.gz
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/t10k-images-idx3-ubyte
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/t10k-images-idx3-ubyte.gz
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/t10k-labels-idx1-ubyte
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/t10k-labels-idx1-ubyte.gz
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/train-images-idx3-ubyte
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/train-images-idx3-ubyte.gz
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/train-labels-idx1-ubyte
+3 - Autoencoders and Variational Autoencoders/3 - Autoencoders and Variational Autoencoders - Professors/data/MNIST/raw/train-labels-idx1-ubyte.gz
+ArtGenerationVAE/._artbench-10-batches-py
+ArtGenerationVAE/artbench-10-python.tar.gz
+ArtGenerationVAE/.idea/.gitignore
+ArtGenerationVAE/.idea/ArtGenerationVAE.iml
+ArtGenerationVAE/.idea/misc.xml
+ArtGenerationVAE/.idea/modules.xml
+ArtGenerationVAE/.idea/vcs.xml
+ArtGenerationVAE/.idea/inspectionProfiles/profiles_settings.xml
+ArtGenerationVAE/artbench-10-python/._artbench-10-batches-py
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._data_batch_1
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._data_batch_2
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._data_batch_3
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._data_batch_4
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._data_batch_5
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._meta
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/._test_batch
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/data_batch_1
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/data_batch_2
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/data_batch_3
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/data_batch_4
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/data_batch_5
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/meta
+ArtGenerationVAE/artbench-10-python/artbench-10-batches-py/test_batch
+*.pt
+*.gz
